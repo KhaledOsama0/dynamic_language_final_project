@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="39" viewBox="0 0 78 39">
+  <defs>
+    <g id="wave" fill="none" stroke="#c4a778" stroke-width="1.5">
+      <path d="M-39 0a39 39 0 0 1 78 0M-32 0a32 32 0 0 1 64 0M-25 0a25 25 0 0 1 50 0M-18 0a18 18 0 0 1 36 0M-11 0a11 11 0 0 1 22 0M-4 0a4 4 0 0 1 8 0"/>
+    </g>
+    <clipPath id="edges"><path d="M0 0H78V19.5Q56 19.5 39 39Q22 19.5 0 19.5Z"/></clipPath>
+  </defs>
+  <use href="#wave" x="0" y="19.5"/>
+  <use href="#wave" x="78" y="19.5"/>
+  <path d="M0 39a39 39 0 0 1 78 0Z" fill="#fffdf7"/>
+  <g clip-path="url(#edges)"><use href="#wave" x="39" y="39"/></g>
+  <path d="M0 19.5a39 39 0 0 1 35 20h-35zm78 0a39 39 0 0 0-35 20h35z" fill="#fffdf7"/>
+  <use href="#wave" x="0" y="58.5"/>
+  <use href="#wave" x="78" y="58.5"/>
+</svg>
