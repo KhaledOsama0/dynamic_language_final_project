@@ -1,0 +1,9 @@
+/node_modules/
+/.next/
+/out/
+/tmp/
+/delivery/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.env*
